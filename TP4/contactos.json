@@ -1,0 +1,27 @@
+[
+  {
+    "nombre": "Marcos",
+    "telefono": "1523458762",
+    "email": "marcostaborda@yahoo.com.ar"
+  },
+  {
+    "nombre": "Maria",
+    "telefono": "1534528904",
+    "email": "mPerez@gmail.com"
+  },
+  {
+    "nombre": "Luis",
+    "telefono": "1523650098",
+    "email": "salinasluis@yahoo.com.ar"
+  },
+  {
+    "nombre": "Tyna",
+    "telefono": "1578653245",
+    "email": "lescanoMartina@gmail.com"
+  },
+  {
+    "nombre": "Mauro",
+    "telefono": "1534508376",
+    "email": "bosteromau@yahoo.com.ar"
+  }
+]

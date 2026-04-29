@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Roberto",
+    "age": 43,
+    "email": "rob23@yahoo.com.ar"
+  },
+  {
+    "name": "Marisa",
+    "age": 50,
+    "email": "marisaLescano@gmail.com"
+  },
+  {
+    "name": "Maria",
+    "age": 23,
+    "email": "MartinezMary@gmail.com"
+  }  
+]

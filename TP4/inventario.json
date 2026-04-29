@@ -1,0 +1,104 @@
+[
+  {
+    "id": "ID-37430-722",
+    "producto": "alfajores Guaymallen x 40",
+    "precio": 11800,
+    "cantidad": 6
+  },
+  {
+    "id": "ID-10030-142",
+    "producto": "caramelos Butter toffe x 800 gr",
+    "precio": 11900,
+    "cantidad": 8
+  },
+  {
+    "id": "ID-62209-239",
+    "producto": "caramelos Arcor menta cristal x 800 gr",
+    "precio": 13279,
+    "cantidad": 6
+  },
+  {
+    "id": "ID-35516-850",
+    "producto": "chupetines Pico dulce x 48u",
+    "precio": 8877,
+    "cantidad": 7
+  },
+  {
+    "id": "ID-99312-845",
+    "producto": "chupetines Baby doll azucarados x 18u",
+    "precio": 10686,
+    "cantidad": 9
+  },
+  {
+    "id": "ID-92271-157",
+    "producto": "caramelos Lipo gajitos x 900 gr",
+    "precio": 8439,
+    "cantidad": 10
+  },
+  {
+    "id": "ID-70452-097",
+    "producto": "chicle Topline x16u",
+    "precio": 13995,
+    "cantidad": 15
+  },
+  {
+    "id": "ID-91755-626",
+    "producto": "chicle Beldent cajax10u",
+    "precio": 14884,
+    "cantidad": 20
+  },
+  {
+    "id": "ID-54920-534",
+    "producto": "chicle Flics blister x 12u",
+    "precio": 8802,
+    "cantidad": 12
+  },
+  {
+    "id": "ID-37869-402",
+    "producto": "obleas Tita caja x36",
+    "precio": 32772,
+    "cantidad": 3
+  },
+  {
+    "id": "ID-40418-601",
+    "producto": "turron Misky x50u",
+    "precio": 13372,
+    "cantidad": 5
+  },
+  {
+    "id": "ID-20012-913",
+    "producto": "bizcochitos Don satur agridulce x200gr",
+    "precio": 35250,
+    "cantidad": 2
+  },
+  {
+    "id": "ID-28259-287",
+    "producto": "galletitas Pepos de membrillo x18u",
+    "precio": 14774,
+    "cantidad": 2
+  },
+  {
+    "id": "ID-55469-545",
+    "producto": "galletitas Chocolinas x25u",
+    "precio": 62400,
+    "cantidad": 2
+  },
+  {
+    "id": "ID-28975-296",
+    "producto": "galletitas Bagley surtidas x 10u",
+    "precio": 63000,
+    "cantidad": 3
+  },
+  {
+    "id": "ID-04691-608",
+    "producto": "papasfritas Listas x46u",
+    "precio": 45278,
+    "cantidad": 5
+  },
+  {
+    "id": "ID-62107-157",
+    "producto": "pack Coca cola x6",
+    "precio": 9855,
+    "cantidad": 10
+  }
+]

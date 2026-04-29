@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hotel Arenales",
+    "habitaciones": [
+      {
+        "numero": 7,
+        "tipo": "Simple",
+        "disponible": true
+      },
+      {
+        "numero": 10,
+        "tipo": "Doble",
+        "disponible": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Hotel NH",
+    "habitaciones": [
+      {
+        "numero": 122,
+        "tipo": "simple",
+        "disponible": true
+      },
+      {
+        "numero": 10,
+        "tipo": "simple",
+        "disponible": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Hotel Florida",
+    "habitaciones": [
+      {
+        "numero": 100,
+        "tipo": "Doble",
+        "disponible": false
+      },
+      {
+        "numero": 89,
+        "tipo": "simple",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Hotel Esmeralda",
+    "habitaciones": [
+      {
+        "numero": 198,
+        "tipo": "Simple",
+        "disponible": false
+      },
+      {
+        "numero": 122,
+        "tipo": "Simple",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nombre": "Ker Recoleta Hotel",
+    "habitaciones": [
+      {
+        "numero": 344,
+        "tipo": "Simple",
+        "disponible": true
+      },
+      {
+        "numero": 500,
+        "tipo": "Doble",
+        "disponible": true
+      },
+      {
+        "numero": 322,
+        "tipo": "Doble",
+        "disponible": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nombre": "Rochester Hotel Classic",
+    "habitaciones": [
+      {
+        "numero": 94,
+        "tipo": "Simple",
+        "disponible": true
+      },
+      {
+        "numero": 107,
+        "tipo": "simple",
+        "disponible": true
+      },
+      {
+        "numero": 115,
+        "tipo": "Doble",
+        "disponible": true
+      },
+      {
+        "numero": 232,
+        "tipo": "Doble",
+        "disponible": true
+      }
+    ]
+  }
+
+]
+

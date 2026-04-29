@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "fecha": "27/3/2026, 11:46:51",
+    "tarea": "Pagar impuestos",
+    "estado": false
+  },
+  {
+    "id": 2,
+    "fecha": "27/3/2026, 11:47:09",
+    "tarea": "Llevar al lavadero las frazadas",
+    "estado": true
+  },
+  {
+    "id": 3,
+    "fecha": "27/3/2026, 11:47:28",
+    "tarea": "Terminar de ver las clases",
+    "estado": false
+  },
+  {
+    "id": 4,
+    "fecha": "27/3/2026, 11:48:29",
+    "tarea": "Ir al super",
+    "estado": false
+  },
+  {
+    "id": 5,
+    "fecha": "28/3/2026, 06:55:20",
+    "tarea": "Comprar comida para los animales",
+    "estado": false
+  }
+]

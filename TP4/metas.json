@@ -1,0 +1,18 @@
+[
+  {
+    "descripcion": "aprender node",
+    "estado": "pendiente"
+  },
+  {
+    "descripcion": "viajar a japon",
+    "estado": "pendiente"
+  },
+  {
+    "descripcion": "pintar la casa",
+    "estado": "pendiente"
+  },
+  {
+    "descripcion": "aprender java",
+    "estado": "pendiente"
+  }  
+]

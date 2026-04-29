@@ -1,0 +1,32 @@
+[
+  {
+    "fecha": "29/3/2026",
+    "actividad": "Tenis",
+    "duracion": 60
+  },
+  {
+    "fecha": "29/3/2026",
+    "actividad": "Futbol",
+    "duracion": 40
+  },
+  {
+    "fecha": "29/3/2026",
+    "actividad": "Natacion",
+    "duracion": 120
+  },
+  {
+    "fecha": "29/3/2026",
+    "actividad": "Correr",
+    "duracion": 30
+  },
+  {
+    "fecha": "29/3/2026",
+    "actividad": "Caminata",
+    "duracion": 30
+  },
+  {
+    "fecha": "29/3/2026",
+    "actividad": "Correr",
+    "duracion": 20
+  }
+]
